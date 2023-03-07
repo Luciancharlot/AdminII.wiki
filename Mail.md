@@ -1,3 +1,4 @@
+# Analyse
 1. Identification des fonctionnalités depuis le CdC.  
 * Accès à une adresse mail pour tous les employés, non dépendantes d'un fournisseur, format « nom.prenom@woodytoys.be ».
 * Adresses mail publiques :
