@@ -1,8 +1,8 @@
 1. Identification des fonctionnalités depuis le CdC.  
 * Accès à une adresse mail pour tous les employés, non dépendantes d'un fournisseur, format « nom.prenom@woodytoys.be ».
 * Adresses mail publiques :
-o	« contact@woodytoys.be » pour la secrétaire.
-o	« b2b@woodytoys.be » pour les commerciaux.
+	* « contact@woodytoys.be » pour la secrétaire.
+	* « b2b@woodytoys.be » pour les commerciaux.
 * Les employés doivent êtres en mesure de consulter leurs mails à leurs postes, en déplacement ou à domicile.
 2. Identification des besoins techniques.
 Sur base du cahier des charges, le client semble avoir besoin d’une infrastructure mail complète et fiable. Elle doit comporter :
