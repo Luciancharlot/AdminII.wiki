@@ -6,10 +6,10 @@
     * « b2b@woodytoys.be » pour les commerciaux.
 * Les employés doivent êtres en mesure de consulter leurs mails à leurs postes, en déplacement ou à domicile.
 ## 2. Identification des besoins techniques.
-Sur base du cahier des charges, le client semble avoir besoin d’une infrastructure mail complète et fiable. Elle doit comporter : 
+> Sur base du cahier des charges, le client semble avoir besoin d’une infrastructure mail complète et fiable. Elle doit comporter : 
     * Un serveur d’envoi d’Emails, utilisant SMTP.
     * Un serveur de réception et de consultation des Emails, utilisant IMAP ou POP.
-Le nom de domaine global serait @woodytoys.be.
+> Le nom de domaine global serait @woodytoys.be.
 Le serveur mail devra impérativement se trouver en DMZ.
 ## 3.identification des choix architecturaux.
 * Les alternatives possibles pour l’envoi d’Emails (SMTP) sont : 
