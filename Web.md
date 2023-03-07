@@ -27,7 +27,7 @@ Etant donné que Microsoft ISS n'est pas open source et n'est disponible que sou
 Solution | Configuration | Utilisation des ressources | Sécurité | Prix | Performance | Documentation
 -- | -- | -- | -- | -- | -- | --
 Apache | une syntaxe de configuration plus complexe et verbeuse, ce qui peut le rendre plus difficile à configurer et à maintenir | Apache peut consommer plus de ressources système, en particulier lorsqu'il gère un grand nombre de demandes simultanées | Robuste | Gratuit | Statique : Lent Dynamique : Rapide | Très complète avec plein d'exemples
-NGINX | une syntaxe de configuration plus simple et plus rationalisée, ce qui le rend plus facile à configurer et à dépanner. | NGINX a une empreinte mémoire plus petite et peut gérer plus de connexions simultanées avec moins de ressources. | robuste, souvent préféré dans les environnements hautement sécurisés en raison de sa surface d'attaque plus petite et de sa configuration par défaut plus sécurisée | Gratuit | Léger et très rapide | Complète
+NGINX | une syntaxe de configuration plus simple et plus rationalisée, ce qui le rend plus facile à configurer et à dépanner. | NGINX a une empreinte mémoire plus petite et peut gérer plus de connexions simultanées avec moins de ressources. | Robuste, souvent préféré dans les environnements hautement sécurisés en raison de sa surface d'attaque plus petite et de sa configuration par défaut plus sécurisée | Gratuit | Léger et très rapide | Complète
 
 <!--EndFragment-->
 </body>
