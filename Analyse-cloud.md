@@ -2,7 +2,7 @@
 
 * L’entreprise souhaite délocaliser ses services dans le clouds
 
-* Elle souhaite aussi un accès sécurisé aux services coulds
+* Elle souhaite aussi un accès sécurisé aux services clouds
 
 # Besoins techniques :
 
@@ -16,22 +16,27 @@ La deuxième zone est réservée aux employés et est appelée zone interne. Ell
 
 # Type d’architecture : 
  
--	PaaS : 
+-	-	PaaS : 
 
-(Plateform-as-a-Service) est un modèle de déploiement de cloud computing qui permet aux développeurs de créer, déployer et gérer des applications sur une plateforme cloud fournie par un tiers. Les fournisseurs de services cloud PaaS prennent en charge l'infrastructure sous-jacente, les systèmes d'exploitation, les outils de développement, les langages de programmation, les bibliothèques et les services d'application, permettant ainsi aux développeurs de se concentrer sur la création d'applications sans se soucier de la gestion de l'infrastructure sous-jacente. Les avantages de PaaS incluent la facilité de développement, la rapidité de déploiement et la réduction des coûts de gestion.
+(Plateform-as-a-Service) est un modèle de déploiement de cloud computing qui permet aux développeurs de créer, déployer et gérer des applications sur une plateforme cloud fournie par un tiers. Les fournisseurs prennent en charge les serveurs et le stockage, les systèmes d'exploitation, les outils de développement permettant ainsi aux développeurs de se concentrer sur la création de leurs programmes/applications sans se soucier de la gestion de l'infrastructure. Ce qui dans notre cas permettrais de simplement « upload » nos docker. 
+
 
 -	IaaS : 
 
-(Infrastructure-as-a-Service) est un modèle de déploiement de cloud computing qui permet aux utilisateurs d'accéder à distance à une infrastructure informatique partagée, telle que des serveurs, des réseaux et des espaces de stockage, via une plateforme virtuelle. Les fournisseurs de services cloud IaaS fournissent une infrastructure sous-jacente sur laquelle les utilisateurs peuvent déployer, gérer et surveiller leurs applications et leurs données sans avoir à acheter ni à gérer physiquement l'infrastructure. Les avantages de l'IaaS incluent la flexibilité, la scalabilité et la réduction des coûts de gestion pour les entreprises. 		
+(Infrastructure-as-a-Service) est un modèle de déploiement de cloud computing qui permet aux utilisateurs d'accéder à distance à une infrastructure virtuelle. Elle permet aux utilisateurs de gérer et surveiller leurs applications et leurs données sans avoir à acheter ni à gérer physiquement du matériel souvent couteux. 
+		
 
 
 # Choix de l'hébergeur :
 
-Il existe de nombreux hébergeurs disponibles j’en ai retenu certains, mais mon choix n’est pas encore totalement fait. D’autres groupe m’ont dit que le leurs se portaient entre AWS et Azure. Je compte faire plus de recherche de mon coté pour me faire mon propre avis qui penchera surement vers AWS 
+Il existe de nombreux hébergeurs disponibles, j’en ai retenu certains : 
 
  - AWS 
  - OvhCloud
  - Hostinger
  - Azure 
  - Firebase  
+
+Mon choix se pose sur Azure car son offre avec GitHub Student est vraiment intéressante mais surtout pour sa grande communauté et documentation qui à mon avis nous sera de grande utilité.
+De plus Azure se lance dans des démarches de réduction d’émissions Carbon et assure fonctionner d’ici 2025 avec 100% d’énergie renouvelables. 
 
