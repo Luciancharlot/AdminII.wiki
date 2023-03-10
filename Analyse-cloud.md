@@ -1,3 +1,5 @@
+Analyse de Tom Heyerick ( groupe 7 ) 
+
 # Fonctionnalités demandées :
 
 * L’entreprise souhaite délocaliser ses services dans le clouds
