@@ -42,3 +42,9 @@ Il existe de nombreux hébergeurs disponibles, j’en ai retenu certains :
 Mon choix se pose sur Azure car son offre avec GitHub Student est vraiment intéressante mais surtout pour son immense communauté et documentation qui à mon avis nous sera de grande utilité.
 De plus Azure se lance dans des démarches de réduction d’émissions Carbon et assure fonctionner d’ici 2025 avec 100% d’énergie renouvelables. 
 
+# Source : 
+
+- https://www.ovhcloud.com/fr/public-cloud/cloud-computing/iaas-paas-saas/#:~:text=Il%20facilite%20l'utilisation%20de,(Software%20as%20a%20Service).
+- https://azure.microsoft.com/fr-fr/pricing/purchase-options/pay-as-you-go/
+- https://www.logiciels.pro/logiciel-saas/microsoft-azure/#:~:text=Microsoft%20Azure%20est%20en%20moyenne,sont%20donc%20globalement%20tr%C3%A8s%20satisfaits.
+
