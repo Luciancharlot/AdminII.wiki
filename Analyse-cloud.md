@@ -20,7 +20,7 @@ La deuxième zone est réservée aux employés et est appelée zone interne. Ell
  
 -	PaaS : 
 
-(Plateform-as-a-Service) est un modèle de déploiement de cloud computing qui permet aux développeurs de créer, déployer et gérer des applications sur une plateforme cloud fournie par un tiers. Les fournisseurs prennent en charge les serveurs et le stockage, les systèmes d'exploitation, les outils de développement permettant ainsi aux développeurs de se concentrer sur la création de leurs programmes/applications sans se soucier de la gestion de l'infrastructure. Ce qui dans notre cas permettrais de simplement « upload » nos docker. 
+(Plateform-as-a-Service) est un modèle de déploiement de cloud computing qui permet aux développeurs de créer, déployer et gérer des applications sur une plateforme cloud fournie par un tiers. Les fournisseurs prennent en charge les serveurs et le stockage, les systèmes d'exploitation, les outils de développement permettant ainsi aux développeurs de se concentrer sur la création de leurs programmes/applications sans se soucier de la gestion de l'infrastructure. Ce qui dans notre cas permettrais de simplement « uploader » nos docker. 
 
 
 -	IaaS : 
