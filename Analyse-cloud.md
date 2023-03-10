@@ -18,7 +18,7 @@ La deuxième zone est réservée aux employés et est appelée zone interne. Ell
 
 # Type d’architecture : 
  
--	-	PaaS : 
+-	PaaS : 
 
 (Plateform-as-a-Service) est un modèle de déploiement de cloud computing qui permet aux développeurs de créer, déployer et gérer des applications sur une plateforme cloud fournie par un tiers. Les fournisseurs prennent en charge les serveurs et le stockage, les systèmes d'exploitation, les outils de développement permettant ainsi aux développeurs de se concentrer sur la création de leurs programmes/applications sans se soucier de la gestion de l'infrastructure. Ce qui dans notre cas permettrais de simplement « upload » nos docker. 
 
@@ -39,6 +39,6 @@ Il existe de nombreux hébergeurs disponibles, j’en ai retenu certains :
  - Azure 
  - Firebase  
 
-Mon choix se pose sur Azure car son offre avec GitHub Student est vraiment intéressante mais surtout pour sa grande communauté et documentation qui à mon avis nous sera de grande utilité.
+Mon choix se pose sur Azure car son offre avec GitHub Student est vraiment intéressante mais surtout pour son immense communauté et documentation qui à mon avis nous sera de grande utilité.
 De plus Azure se lance dans des démarches de réduction d’émissions Carbon et assure fonctionner d’ici 2025 avec 100% d’énergie renouvelables. 
 
