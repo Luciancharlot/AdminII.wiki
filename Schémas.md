@@ -11,9 +11,12 @@ Dans ce schéma de conteneurisation, on peut retrouver une première zone DMZ re
 * un conteneur comportant le serveur mail.
 * un conteneur comportant le serveur DNS externe.
 * un conteneur comportant le serveur web.  
+  
 Ensuite, nous avons également 3 conteneurs compris dans la Trusted zone : 
 * un pour le serveur intranet.
 * un pour le serveur DNS interne.
 * un pour le résolveur.  
+  
 De l'autre côté d'un 2e pare-feu, nous retrouvons les différents users, séparés dans des conteneurs en fonction de leur tâche (Direction, Administration, Entrepôt).  
+  
 Et pour finir, dans une zone DMZ interne, nous retrouvons la base de donnée dans un conteneur dédié.
