@@ -5,10 +5,9 @@ responsable: Lucian Charlot
 * Site de vente réservé uniquement de vendeur à vendeur : b2b.woodytoys.be
 * Un outil ERP Web uniquement accessible sur le réseau interne pour la gestion des clients, commandes, stocks et l'organisation de la production
 
-Donc un logiciel permettant :
+Donc un server web permettant :
 
 * de gérer plusieurs sites webs
-* d'interagir avec des APIs
 * d'interagir avec une base de données en PHP/MySQL
 
 # Identification et comparaison des solutions possibles
@@ -26,16 +25,35 @@ Etant donné que Microsoft ISS n'est pas open source et n'est disponible que sou
 
 Solution | Configuration | Utilisation des ressources | Sécurité | Prix | Performance | Documentation
 -- | -- | -- | -- | -- | -- | --
-Apache | une syntaxe de configuration plus complexe et verbeuse, ce qui peut le rendre plus difficile à configurer et à maintenir | Apache peut consommer plus de ressources système, en particulier lorsqu'il gère un grand nombre de demandes simultanées | Robuste | Gratuit | Statique : Lent Dynamique : Rapide | Très complète avec plein d'exemples
-NGINX | une syntaxe de configuration plus simple et plus rationalisée, ce qui le rend plus facile à configurer et à dépanner. | NGINX a une empreinte mémoire plus petite et peut gérer plus de connexions simultanées avec moins de ressources. | Robuste, souvent préféré dans les environnements hautement sécurisés en raison de sa surface d'attaque plus petite et de sa configuration par défaut plus sécurisée | Gratuit | Léger et très rapide | Complète
+Apache | une syntaxe de configuration plus complexe et verbeuse, ce qui peut le rendre plus difficile à configurer et à maintenir | Apache peut consommer plus de ressources système, en particulier lorsqu'il gère un grand nombre de demandes simultanées | Robuste, mais est configuré pour être plus flexible et peut nécessiter une configuration supplémentaire pour renforcer la sécurité | Gratuit | *Statique : Lent *Dynamique : Rapide | Très complète avec plein d'exemples
+NGINX | une syntaxe de configuration plus simple et plus rationalisée, ce qui le rend plus facile à configurer et à dépanner. | NGINX a une empreinte mémoire plus petite et peut gérer plus de connexions simultanées avec moins de ressources. | Robuste, souvent préféré dans les environnements hautement sécurisés en raison de sa surface d'attaque plus petite et de sa configuration par défaut plus sécurisée | Gratuit | **Léger et très rapide | Complète
 
 <!--EndFragment-->
+*<a href="https://hackr.io/blog/nginx-vs-apache">Benchmark</a><br>
+**<a href="https://www.rootusers.com/linux-web-server-performance-benchmark-2016-results/">Benchmark2</a>
 </body>
 </html>
 
+# Choix et justification de la solution
+
+## Serveur Apache HTTPS
+Après analyse, nous avons choisi Apache car même si NGINX est plus puissant**, il est très simple d'implémenter les modules PHP nécessaires. Apache est également populaire en raison de sa facilité de configuration par rapport à NGINX. Il est beaucoup plus facile à installer et à configurer que ce dernier. D'autre part, NGINX propose un proxy inverse intégré (3), mais après discussion, il existe également une solution du côté d'Apache (5). 
+
+# Elements de config 
+Pour installer la solution, voici les étapes qu'il faudra suivre :
+
+Vérifier la compatibilité du serveur avec les prérequis d'Apache
+* Installer Apache sur la machine
+* Configurer les différents fichiers responsable du bon fonctionnement du serveur Web
+* Mettre en place HTTPS
+* Déployer la configuration dans un container Docker sur la machine
+* Configurer le backend en PHP pour la communication avec la DB
+
 # sources
-1. Wikipedia, APACHE HTTP Server, [En ligne], https://fr.wikipedia.org/wiki/Apache_HTTP_Server.
-1. Wikipedia, NGINX, [En ligne], https://fr.wikipedia.org/wiki/NGINX.
-1. Nginx , [En ligne], https://www.nginx.com/.
-1. Wikipedia, Microsoft IIS, [En ligne], https://fr.wikipedia.org/wiki/Internet_Information_Services.
+1. <a href="https://fr.wikipedia.org/wiki/Apache_HTTP_Server">Wikipedia, APACHE HTTP Server</a>, [En ligne], version du 9 février 2023.(consulté le 07/03/23)
+1. <a href="https://fr.wikipedia.org/wiki/NGINX">Wikipedia, NGINX</a>, [En ligne], version du 30 juin 2021 .(consulté le 07/03/23)
+1. <a href="https://www.nginx.com/">Nginx</a>,Nginx [En ligne].(consulté le 07/03/23)
+1. <a href="https://fr.wikipedia.org/wiki/Internet_Information_Services">Wikipedia, Microsoft IIS</a>, [En ligne], version du 19 septembre 2022 .(consulté le 07/03/23)
+1. <a href = "https://httpd.apache.org/docs/2.4/fr/misc/security_tips.html">Apache, Security Tips</a>, [En ligne]. (consulté le 14/03/23 ).
+1. ChatGPT (consulté le 07/03/23)
 ***
