@@ -1,5 +1,7 @@
 # Réseau (v1)
-![image](https://user-images.githubusercontent.com/120590260/224365687-14da0be5-8081-455d-869a-e88aa71a13d4.png)
+![image](https://user-images.githubusercontent.com/120590260/225023981-dc97ca50-8fae-4898-8062-d806a4bb74fc.png)
+## Texte explicatif
 ***
 # Conteneurisation (v1)
-![Docker diagram drawio](https://user-images.githubusercontent.com/120590260/224365538-650d0dcd-ded9-4996-8746-8bcf767fb4ad.png)
+![image](https://user-images.githubusercontent.com/120590260/225023935-adac9879-4281-4f53-afcd-a15258242804.png)
+## Texte explicatif
