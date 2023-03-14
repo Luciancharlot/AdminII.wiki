@@ -31,7 +31,19 @@ L'entreprise souhaite avoir 3 sites, le premier est un site vitrine pour l'entre
 		
 
 
-# Choix de l'hébergeur :
+# Choix de l'hébergeur :+1: 
+
+
+L'hébergeur devra respecter certaines conditions: 
+ 
+- Au vu des schémas docker préalablement réalisé par notre groupe nous constatons que nous allons devoir héberger une dizaine de container dans des réseaux différents.  
+
+- Le client souhaites mettre à jour son infra, il nous faut donc un hébérgeur à la pointe de la technologie et qui le restera ( une grosse boite avec de gros moyen ).
+
+- Comme tout client le prix est une préoccupation importante, il faut donc un choix qui propose des services de qualités à bas Prix. 
+
+- L'entreprise met un accent sur le développement durable ==> il faut donc un hébergeur avec les même convictions 
+
 
 Il existe de nombreux hébergeurs disponibles, j’en ai retenu certains : 
 
