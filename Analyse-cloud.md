@@ -15,6 +15,8 @@ Pour assurer une connexion sécurisée aux services, il est important de les sé
 
 La deuxième zone est réservée aux employés et est appelée zone interne. Elle est accessible uniquement aux employés et pour leur permettre de se connecter au réseau interne comme s'ils étaient sur le même réseau, un réseau privé virtuel (VPN) sera mis en place. Ce VPN assurera une connexion sécurisée entre les différents réseaux et permettra aux employés d'accéder aux services de manière sécurisée.
 
+L'entreprise souhaite avoir 3 sites, le premier est un site vitrine pour l'entreprise, le second est un site de vente en ligne B2B, ils seront tout les 2 déployer sur le web afin que n'importe quel client puisse y accéder de n'importe où. Le dernier est un site de gestion interne (ERP) qui sera accesible uniquement pour les employés présents dans le réseau de l'entreprise. Le B2B et l'ERP seront tout 2 lié à une même DB, le client ne demande qu'un POOC afin de prouver le bon fonctionnement des liaisons WEB <==> DB. 
+
 
 # Type d’architecture : 
  
