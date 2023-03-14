@@ -15,6 +15,8 @@ Pour assurer une connexion sécurisée aux services, il est important de les sé
 
 La deuxième zone est réservée aux employés et est appelée zone interne. Elle est accessible uniquement aux employés et pour leur permettre de se connecter au réseau interne comme s'ils étaient sur le même réseau, un réseau privé virtuel (VPN) sera mis en place. Ce VPN assurera une connexion sécurisée entre les différents réseaux et permettra aux employés d'accéder aux services de manière sécurisée.
 
+_------ Le paragraphe suivant à été modifié suite aux remarques TLCA ==>_
+
 L'entreprise souhaite avoir 3 sites, le premier est un site vitrine pour l'entreprise, le second est un site de vente en ligne B2B, ils seront tout les 2 déployer sur le web afin que n'importe quel client puisse y accéder de n'importe où. Le dernier est un site de gestion interne (ERP) qui sera accesible uniquement pour les employés présents dans le réseau de l'entreprise. Le B2B et l'ERP seront tout 2 lié à une même DB, le client ne demande qu'un POOC afin de prouver le bon fonctionnement des liaisons WEB <==> DB. 
 
 
@@ -29,7 +31,7 @@ L'entreprise souhaite avoir 3 sites, le premier est un site vitrine pour l'entre
 
 (Infrastructure-as-a-Service) est un modèle de déploiement de cloud computing qui permet aux utilisateurs d'accéder à distance à une infrastructure virtuelle. Elle permet aux utilisateurs de gérer et surveiller leurs applications et leurs données sans avoir à acheter ni à gérer physiquement du matériel souvent couteux. 
 		
-
+_----La suite du document à été modifié suite aux remarques TLCA ==>_
 
 # Choix de l'hébergeur :
 
@@ -57,7 +59,6 @@ Il existe de nombreux hébergeurs disponibles, j’en ai retenu certains :
  
  - [4] Azure : 100$ de crédit avec Students pack et l'accès à un pack de services gratuit ( vm, sql db, db blob...)   
 
- - Firebase : petite erreur de ma part, Firebase ne permet pas un stockage des containers. 
 
 [4] Mon choix se pose sur Azure car son offre avec GitHub Student est vraiment intéressante mais surtout pour son immense communauté et documentation qui à mon avis nous sera de grande utilité.
 
