@@ -17,16 +17,16 @@ Donc un server web permettant :
 * IIS : Serveur Web proposé par Microsoft en 1995 sous Windows NT 3.51(4)
 ## Comparatif
 
-Etant donné que Microsoft ISS n'est pas open source et n'est disponible que sous Windows, nous avons décider de faire un comparatif uniquement de Apache et NGINX, qui sont eux en open source et sont disponible sous Windows et UNIX.
+Etant donné que Microsoft ISS n'est pas open source et n'est disponible que sous Windows, nous avons décider de faire un comparatif uniquement de Apache et NGINX, qui sont eux en open source, sont disponible sous Windows et prennent en charge une grande variété de langages de programmation tels que UNIX et PHP, Python, Ruby, Perl, etc..
 
 <html>
 <body>
 <!--StartFragment-->
 
-Solution | Configuration | Utilisation des ressources | Sécurité | Prix | Performance | Documentation
--- | -- | -- | -- | -- | -- | --
-Apache | une syntaxe de configuration plus complexe et verbeuse, ce qui peut le rendre plus difficile à configurer et à maintenir | Apache peut consommer plus de ressources système, en particulier lorsqu'il gère un grand nombre de demandes simultanées | Robuste, mais est configuré pour être plus flexible et peut nécessiter une configuration supplémentaire pour renforcer la sécurité | Gratuit | *Statique : Lent *Dynamique : Rapide | Très complète avec plein d'exemples
-NGINX | une syntaxe de configuration plus simple et plus rationalisée, ce qui le rend plus facile à configurer et à dépanner. | NGINX a une empreinte mémoire plus petite et peut gérer plus de connexions simultanées avec moins de ressources. | Robuste, souvent préféré dans les environnements hautement sécurisés en raison de sa surface d'attaque plus petite et de sa configuration par défaut plus sécurisée | Gratuit | **Léger et très rapide | Complète
+Solution | Configuration | Utilisation des ressources | Sécurité | Virtual Hosting | Prix | Performance | Documentation
+-- | -- | -- | -- | -- | -- | -- | --
+Apache | une syntaxe de configuration plus complexe et verbeuse, ce qui peut le rendre plus difficile à configurer et à maintenir | Apache peut consommer plus de ressources système, en particulier lorsqu'il gère un grand nombre de demandes simultanées | Robuste, mais est configuré pour être plus flexible et peut nécessiter une configuration supplémentaire pour renforcer la sécurité | considéré comme plus efficace et plus sécurisé pour le virtual hosting en raison de son architecture basée sur les événements et de sa configuration flexible | Gratuit | *Statique : Lent *Dynamique : Rapide | Très complète avec plein d'exemples
+NGINX | une syntaxe de configuration plus simple et plus rationalisée, ce qui le rend plus facile à configurer et à dépanner. | NGINX a une empreinte mémoire plus petite et peut gérer plus de connexions simultanées avec moins de ressources. | Robuste, souvent préféré dans les environnements hautement sécurisés en raison de sa surface d'attaque plus petite et de sa configuration par défaut plus sécurisée | est souvent considéré comme plus convivial pour les débutants | Gratuit | **Léger et très rapide | Complète
 
 <!--EndFragment-->
 *<a href="https://hackr.io/blog/nginx-vs-apache">Benchmark</a><br>
