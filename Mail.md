@@ -32,6 +32,6 @@ Suivant le même raisonnement que pour le MTA, nous avons choisi Dovecot pour la
 * WIKIPEDIA,Dovecot,https://fr.wikipedia.org/w/index.php?title=Dovecot&oldid=179241892, (consulté le 07/03/23)
 * WIKIPEDIA,Postfix,https://fr.wikipedia.org/w/index.php?title=Postfix&oldid=193067295, (consulté le 07/03/23)
 * MAILTRAP,sendmail postfix exim,https://mailtrap.io/blog/postfix-sendmail-exim/#:~:text=Sendmail%20is%20a%20poor%20competitor,handles%20queuing%20better%20and%20faster, (consulté le 07/03/23)
-* ChatGPT, (consulté le 07/03/23)
+* ChatGPT, (consulté le 07/03/23), consulté pour approfondir les informations relatives aux différents protocoles et leurs fonctionnement. Question type : "Quels sont les avantages de ###", "Quelles sont les alternatives à ###". Réponses suffisantes mais pas assez argumentées, nécessité donc de se tourner vers les autres forums/sites.
 
 
