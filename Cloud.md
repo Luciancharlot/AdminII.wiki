@@ -67,17 +67,17 @@ Il existe de nombreux hébergeurs disponibles, j’en ai retenu certains :
 [6] De plus Azure se lance dans des démarches de réduction d’émissions Carbon et assure fonctionner d’ici 2025 avec 100% d’énergie renouvelables. 
 
 ##  Sources : 
-- [1]<a href="https://www.hostinger.fr/?ppc_campaign=google_search_brand&bidkw=hostinger&gclid=Cj0KCQjwtsCgBhDEARIsAE7RYh3FAOur7MdnhrT4npYSyuksBV1hyjib2sIho_f4pEO9w3fB5SCh5m0aAqKjEALw_wcB"> Hostinger </a> consulté le 8/3/2023
+- [1] Version du 8/3/2023 <a href="https://www.hostinger.fr/?ppc_campaign=google_search_brand&bidkw=hostinger&gclid=Cj0KCQjwtsCgBhDEARIsAE7RYh3FAOur7MdnhrT4npYSyuksBV1hyjib2sIho_f4pEO9w3fB5SCh5m0aAqKjEALw_wcB"> Hostinger </a> consulté le 8/3/2023
 
-- [2] <a href="https://aws.amazon.com/fr/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all"> AWS </a> consulté le 8/3/2023
+- [2]  Version du 8/3/2023 <a href="https://aws.amazon.com/fr/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all"> AWS </a> consulté le 8/3/2023
 
-- [3]<a href="https://www.ovhcloud.com/fr/public-cloud/cloud-computing/iaas-paas-saas/#:~:text=Il%20facilite%20l'utilisation%20de,(Software%20as%20a%20Service)"> OVH </a> consulté le 8/3/2023
+- [3] Version du 8/3/2023 <a href="https://www.ovhcloud.com/fr/public-cloud/cloud-computing/iaas-paas-saas/#:~:text=Il%20facilite%20l'utilisation%20de,(Software%20as%20a%20Service)"> OVH </a> consulté le 8/3/2023
 
-- [4] <a href="https://azure.microsoft.com/fr-fr/pricing/purchase-options/pay-as-you-go/.
+- [4] Version du 8/3/2023 <a href="https://azure.microsoft.com/fr-fr/pricing/purchase-options/pay-as-you-go/.
 "> Azure </a> consulté le 8/3/2023
 
-- [5] <a href="https://www.logiciels.pro/logiciel-saas/microsoft-azure/#:~:text=Microsoft%20Azure%20est%20en%20moyenne,sont%20donc%20globalement%20tr%C3%A8s%20satisfaits">  Avis/évaluations sur AZURE   </a> consulté le 8/3/2023
-- [6] <a href="https://azure.microsoft.com/fr-fr/explore/global-infrastructure/sustainability/#carbon-benefits"> Aspect éco d'Azure </a> consulté le 8/3/2023
+- [5] Version du 8/3/2023 <a href="https://www.logiciels.pro/logiciel-saas/microsoft-azure/#:~:text=Microsoft%20Azure%20est%20en%20moyenne,sont%20donc%20globalement%20tr%C3%A8s%20satisfaits">  Avis/évaluations sur AZURE   </a> consulté le 8/3/2023
+- [6] Version du 8/3/2023 <a href="https://azure.microsoft.com/fr-fr/explore/global-infrastructure/sustainability/#carbon-benefits"> Aspect éco d'Azure </a> consulté le 8/3/2023
 
 
 
