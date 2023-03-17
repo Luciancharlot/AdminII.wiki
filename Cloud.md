@@ -71,7 +71,7 @@ Il existe de nombreux hébergeur mais aussi des vps (qui ne m'interresse pas car
 | Azure     | Gratuit  |SQL Database    | IaaS et CaaS |++|
 
 
-[4] Etant donné que Hostinger et OVHCloud ne sont pas gratuit je les élimine directement. Il me reste à choisir entre Azure et AWS qui sont très similaire de part leurs pricing, service, documentation. Mon choix se pose sur Azure car je suis déja un peut familiarisé avec cet environnement. Son offre avec GitHub Student est vraiment intéressante mais surtout pour son immense communauté et documentation qui à mon avis, nous sera de grande utilité. Azure propose également un service gratuit de stockage de données ( Azure SQL Database ) qui sera necessaire pour le projet. Il existe Azure Application Gateway ou Azure Front Door pour gérer l'accès aux applications web. Ainsi que Azure Firewall pour protéger les ressources de la DMZ interne. 
+[4] Etant donné que Hostinger et OVHCloud ne sont pas gratuit je les élimine directement. Il me reste à choisir entre Azure et AWS qui sont très similaire de part leurs pricing, service, documentation. Mon choix se pose sur Azure car je suis déja un peut familiarisé avec cet environnement. Son offre avec GitHub Student est vraiment intéressante mais surtout pour son immense communauté et documentation qui à mon avis, nous sera de grande utilité. Azure propose également un service gratuit de stockage de données ( Azure SQL Database ) qui sera necessaire pour le projet. Il existe Azure Application Gateway ou Azure Front Door pour gérer l'accès aux applications web. Ainsi que Azure Firewall. 
 
 [6] De plus Azure se lance dans des démarches de réduction d’émissions Carbon et assure fonctionner d’ici 2025 avec 100% d’énergie renouvelables. 
 
