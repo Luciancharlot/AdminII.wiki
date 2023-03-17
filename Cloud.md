@@ -1,12 +1,14 @@
+# Analyse Cloud
+
 Analyse de Tom Heyerick ( groupe 7 ) 
 
-# Fonctionnalités demandées :
+##  Fonctionnalités demandées :
 
 * L’entreprise souhaite délocaliser ses services dans le clouds
 
 * Elle souhaite aussi un accès sécurisé aux services clouds
 
-# Besoins techniques :
+## Besoins techniques :
 
 
 Pour migrer les services de WoodyToys, il est nécessaire d'utiliser un des nombreux services Cloud qui ont chacun leurs avantages et inconvénients.
@@ -20,7 +22,7 @@ _------ Le paragraphe suivant à été modifié suite aux remarques TLCA ==>_
 L'entreprise souhaite avoir 3 sites, le premier est un site vitrine pour l'entreprise, le second est un site de vente en ligne B2B, ils seront tout les 2 déployer sur le web afin que n'importe quel client puisse y accéder de n'importe où. Le dernier est un site de gestion interne (ERP) qui sera accesible uniquement pour les employés présents dans le réseau de l'entreprise. Le B2B et l'ERP seront tout 2 lié à une même DB, le client ne demande qu'un POOC afin de prouver le bon fonctionnement des liaisons WEB <==> DB. 
 
 
-# Type d’architecture : 
+##  Type d’architecture : 
  
 -	PaaS : 
 
@@ -33,7 +35,7 @@ L'entreprise souhaite avoir 3 sites, le premier est un site vitrine pour l'entre
 		
 _----La suite du document à été modifié suite aux remarques TLCA ==>_
 
-# Choix de l'hébergeur :
+##  Choix de l'hébergeur :
 
 
 L'hébergeur devra respecter certaines conditions: 
@@ -64,7 +66,7 @@ Il existe de nombreux hébergeurs disponibles, j’en ai retenu certains :
 
 [6] De plus Azure se lance dans des démarches de réduction d’émissions Carbon et assure fonctionner d’ici 2025 avec 100% d’énergie renouvelables. 
 
-# Source : 
+##  Sources : 
 - [1]<a href="https://www.hostinger.fr/?ppc_campaign=google_search_brand&bidkw=hostinger&gclid=Cj0KCQjwtsCgBhDEARIsAE7RYh3FAOur7MdnhrT4npYSyuksBV1hyjib2sIho_f4pEO9w3fB5SCh5m0aAqKjEALw_wcB"> Hostinger </a> consulté le 8/3/2023
 
 - [2] <a href="https://aws.amazon.com/fr/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all"> AWS </a> consulté le 8/3/2023
