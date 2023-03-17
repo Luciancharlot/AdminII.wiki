@@ -71,23 +71,23 @@ Il existe de nombreux hébergeur mais aussi des vps (qui ne m'interresse pas car
 | Azure     | Gratuit  |SQL Database    | IaaS et CaaS |++|
 
 
-[4] Etant donné que Hostinger et OVHCloud ne sont pas gratuit je les élimine directement. Il me reste à choisir entre Azure et AWS qui sont très similaire de part leurs pricing, service, documentation. Mon choix se pose sur Azure car je suis déja un peut familiarisé avec cet environnement. Son offre avec GitHub Student est vraiment intéressante mais surtout pour son immense communauté et documentation qui à mon avis, nous sera de grande utilité. Azure propose également un service gratuit de stockage de données ( Azure SQL Database ) qui sera necessaire pour le projet. Il existe Azure Application Gateway ou Azure Front Door pour gérer l'accès aux applications web. Ainsi que Azure Firewall. 
+[4] Etant donné que Hostinger et OVHCloud ne sont pas gratuit je les élimine directement. Il me reste à choisir entre Azure et AWS qui sont très similaire de part leurs pricing, service, documentation. Mon choix se pose sur Azure car je suis déja un peut familiarisé avec cet environnement. Son offre avec GitHub Student est vraiment intéressante mais surtout pour son immense communauté et documentation qui à mon avis, nous sera de grande utilité. Azure propose également un service gratuit de stockage de données ( Azure SQL Database ) qui sera necessaire pour le projet. Il existe Azure Application Gateway ou Azure Front Door pour gérer l'accès aux applications web. Azure Firewall. Ou bien Azure Container Instance avec VNet qui permet de séparer les réseaux. tout ces services nous seront clairement utile. 
 
 [6] De plus Azure se lance dans des démarches de réduction d’émissions Carbon et assure fonctionner d’ici 2025 avec 100% d’énergie renouvelables. 
 
 ##  Sources : 
-- [1] Version du 8/3/2023 <a href="https://www.hostinger.fr/?ppc_campaign=google_search_brand&bidkw=hostinger&gclid=Cj0KCQjwtsCgBhDEARIsAE7RYh3FAOur7MdnhrT4npYSyuksBV1hyjib2sIho_f4pEO9w3fB5SCh5m0aAqKjEALw_wcB"> Hostinger </a> consulté le 8/3/2023
+- [1] Version du 8/3/2023 Auteur: inconnu <a href="https://www.hostinger.fr/?ppc_campaign=google_search_brand&bidkw=hostinger&gclid=Cj0KCQjwtsCgBhDEARIsAE7RYh3FAOur7MdnhrT4npYSyuksBV1hyjib2sIho_f4pEO9w3fB5SCh5m0aAqKjEALw_wcB"> La Plateforme d'Hébergement faite pour vous - Hostinger </a> consulté le 8/3/2023
 
-- [2]  Version du 8/3/2023 <a href="https://aws.amazon.com/fr/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all"> AWS </a> consulté le 8/3/2023
+- [2]  Version du 8/3/2023 Auteur: inconnu <a href="https://aws.amazon.com/fr/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=*all&awsf.Free%20Tier%20Categories=*all"> Offres et services gratuits | Solution de cloud | Amazon Web Services </a> consulté le 8/3/2023
 
-- [3] Version du 8/3/2023 <a href="https://www.ovhcloud.com/fr/public-cloud/cloud-computing/iaas-paas-saas/#:~:text=Il%20facilite%20l'utilisation%20de,(Software%20as%20a%20Service)"> OVH </a> consulté le 8/3/2023
+- [3] Version du 8/3/2023 Auteur: inconnu <a href="https://www.ovhcloud.com/fr/public-cloud/cloud-computing/iaas-paas-saas/#:~:text=Il%20facilite%20l'utilisation%20de,(Software%20as%20a%20Service)"> OVH devient OVHcloud.com : Leader européen du Cloud </a> consulté le 8/3/2023
 
-- [4] Version du 8/3/2023 <a href="https://azure.microsoft.com/fr-fr/pricing/purchase-options/pay-as-you-go/.
-"> Azure </a> consulté le 8/3/2023
+- [4] Version du 8/3/2023 Auteur: inconnu <a href="https://azure.microsoft.com/fr-fr/pricing/purchase-options/pay-as-you-go.
+"> Paiement à l’utilisation – Acheter directement | Microsoft Azure </a> consulté le 8/3/2023
 
-- [5] Version du 8/3/2023 <a href="https://www.logiciels.pro/logiciel-saas/microsoft-azure/#:~:text=Microsoft%20Azure%20est%20en%20moyenne,sont%20donc%20globalement%20tr%C3%A8s%20satisfaits">  Avis/évaluations sur AZURE   </a> consulté le 8/3/2023
+- [5] Version du 8/3/2023 Auteur: inconnu <a href="https://www.logiciels.pro/logiciel-saas/microsoft-azure/#:~:text=Microsoft%20Azure%20est%20en%20moyenne,sont%20donc%20globalement%20tr%C3%A8s%20satisfaits">  Avis/évaluations sur AZURE   </a> consulté le 8/3/2023
 
-- [6] Version du 8/3/2023 <a href="https://azure.microsoft.com/fr-fr/explore/global-infrastructure/sustainability/#carbon-benefits"> Aspect éco d'Azure </a> consulté le 8/3/2023
+- [6] Version du 8/3/2023 Auteur: inconnu <a href="https://azure.microsoft.com/fr-fr/explore/global-infrastructure/sustainability/#carbon-benefits"> Aspect éco d'Azure </a> consulté le 8/3/2023
 
 
 
