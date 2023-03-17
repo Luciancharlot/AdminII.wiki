@@ -37,32 +37,41 @@ _----La suite du document à été modifié suite aux remarques TLCA ==>_
 
 ##  Choix de l'hébergeur :
 
+Grace à notre schéma de conteurisation nous pouvons constater que nous allons avoir besoin de plusieurs réseaux ( DMZ, DMZ Interne, Trusted Zone, LAN) ainsi qu'une accès vers le web relié à un Firewall. Une Db doit être aussi impléménté, afin que les données soient persistantes l'idéal serait d'utiliser une service cloud de stockage des données. 
 
-L'hébergeur devra respecter certaines conditions: 
+En plus de cela l'hébergeur devra respecter d'autres conditions conditions: 
  
 - Au vu des schémas docker préalablement réalisé par notre groupe nous constatons que nous allons devoir héberger une dizaine de container dans des réseaux différents.  
 
-- Le client souhaites mettre à jour son infra, il nous faut donc un hébérgeur à la pointe de la technologie et qui le restera ( une grosse boite avec de gros moyen ).
+- Le client souhaites mettre à jour son infra, il nous faut donc un hébérgeur à la pointe de la technologie et qui le restera
 
 - Comme tout client le prix est une préoccupation importante, il faut donc un choix qui propose des services de qualités à bas Prix. 
 
 - L'entreprise met un accent sur le développement durable ==> il faut donc un hébergeur avec les même convictions 
 
+Il existe de nombreux hébergeur mais aussi des vps (qui ne m'interresse pas car je trouve plus simple de travailler avec des hébérgeurs)
 
-Il existe de nombreux hébergeurs disponibles, j’en ai retenu certains : 
+ Voici les hébergeurs retenu : 
  
  - [1] Hostinger : L'offre proposée ici est intérésante mais n'est pas gratuite : 3€/mois.
 
  - [2] AWS : Il existe beaucoup d'offres chez aws( EC2: 750 heures de calculs, Amazon S3: 5go de stockage, Amazon Lightsail: Tout ce dont 
-             vous avez besoin pour lancer votre projet ) Ici LIghtSail nous interesse le plus 
+             vous avez besoin pour lancer votre projet ) Ici LightSail nous interesse le plus 
 
  - [3] OvhCloud : OVH ne donne pas accès à d'offres interresantes/gratuites qui irait pour notre projet. 
 
  
- - [4] Azure : 100$ de crédit avec Students pack et l'accès à un pack de services gratuit ( vm, sql db, db blob...)   
+ - [4] Azure : 100$ de crédit avec Students pack et l'accès à un pack de services gratuit ( vm, sql db, db blob...) 
+
+| Hébergeur | Prix     | DB     | Type         | Service |
+| --------  | -------- |-------- |--------------|---------|
+| Hostinger | 3€/mois  |  /      | Iaas         | + |
+| AWS       | Gratuit  |Amazon RDS   | IaaS et CaaS |++|
+| OvhCloud  | 3,5€/mois| /       | IaaS         |+|
+| Azure     | Gratuit  |SQL Database    | IaaS et CaaS |++|
 
 
-[4] Mon choix se pose sur Azure car son offre avec GitHub Student est vraiment intéressante mais surtout pour son immense communauté et documentation qui à mon avis nous sera de grande utilité.
+[4] Etant donné que Hostinger et OVHCloud ne sont pas gratuit je les élimine directement. Il me reste à choisir entre Azure et AWS qui sont très similaire de part leurs pricing, service, documentation. Mon choix se pose sur Azure car je suis déja un peut familiarisé avec cet environnement. Son offre avec GitHub Student est vraiment intéressante mais surtout pour son immense communauté et documentation qui à mon avis, nous sera de grande utilité. Azure propose également un service gratuit de stockage de données ( Azure SQL Database ) qui sera necessaire pour le projet. Il existe Azure Application Gateway ou Azure Front Door pour gérer l'accès aux applications web. Ainsi que Azure Firewall pour protéger les ressources de la DMZ interne. 
 
 [6] De plus Azure se lance dans des démarches de réduction d’émissions Carbon et assure fonctionner d’ici 2025 avec 100% d’énergie renouvelables. 
 
@@ -77,6 +86,7 @@ Il existe de nombreux hébergeurs disponibles, j’en ai retenu certains :
 "> Azure </a> consulté le 8/3/2023
 
 - [5] Version du 8/3/2023 <a href="https://www.logiciels.pro/logiciel-saas/microsoft-azure/#:~:text=Microsoft%20Azure%20est%20en%20moyenne,sont%20donc%20globalement%20tr%C3%A8s%20satisfaits">  Avis/évaluations sur AZURE   </a> consulté le 8/3/2023
+
 - [6] Version du 8/3/2023 <a href="https://azure.microsoft.com/fr-fr/explore/global-infrastructure/sustainability/#carbon-benefits"> Aspect éco d'Azure </a> consulté le 8/3/2023
 
 
