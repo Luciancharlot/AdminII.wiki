@@ -6,7 +6,7 @@ Actuellement, notre réseau n'étant pas encore déployé sur Azure, l'ensemble 
 ![image](https://user-images.githubusercontent.com/120590260/226596917-ba961fa0-667b-47c5-9721-176e7a1d2a80.png)
 ![image](https://user-images.githubusercontent.com/120590260/226599729-9d29cc11-52dc-43f9-b64a-e0c9bc4f0926.png)
 
-La base de donnée est une DB MySql, ayant l'adresse 192.168.100.2 et comportant un tableau avec 3 utilisateurs, affichable via une requête http.
+La base de donnée est une DB MySql, ayant l'adresse 192.168.100.2 et comportant un tableau avec 3 utilisateurs, affichable via une requête php.
 ## Mail
 ![image](https://user-images.githubusercontent.com/120590260/226597809-58339e4a-9a93-4b8a-af26-f9847c7406f6.png)  
 Le serveur Mail est un serveur fonctionnant avec Dovecot et Postfix. Son adresse est 192.168.100.3. L'utilisation via Mutt n'a pas encore été configurée mais le serveur est fonctionnel via connexion Telnet.
