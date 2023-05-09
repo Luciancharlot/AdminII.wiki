@@ -14,31 +14,31 @@
 
 # Risques associés
 
-## Accès non autorisé
+### Accès non autorisé
 - Probabilité : Moyenne
 - Impact : Fort
 - Estimation du risque : Élevé
 - Contre-mesure : Authentification forte, pare-feu, logs et surveillance
 
-## Injections SQL
+### Injections SQL
 - Probabilité : Moyen
 - Impact : Fort
 - Estimation du risque : Élevé
 - Contre-mesure : Validation des entrées, paramétrage des requêtes SQL, WAF "Web Application Firewall"
 
-## Attaques par force brute
+### Attaques par force brute
 - Probabilité : Moyenne
 - Impact : Fort
 - Estimation du risque : Important
 - Contre-mesure : Limitation du nombre de tentatives, CAPTCHA, verrouillage de compte
 
-## Déni de service (DoS/DDoS)
+### Déni de service (DoS/DDoS)
 - Probabilité : Faible
 - Impact : Fort
 - Estimation du risque : Moyen
 - Contre-mesure : Pare-feu, CDN, monitoring et alertes
 
-## Failles de sécurité
+### Failles de sécurité
 - Probabilité : Moyenne
 - Impact : Fort
 - Estimation du risque : Important
